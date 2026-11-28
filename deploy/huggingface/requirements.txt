@@ -1,5 +1,5 @@
 gradio==6.32.0
-spaces==0.51.3
+spaces>=0.52.1
 Pillow>=13.0.0
 certifi>=2026.10.18
 aiohttp>=3.14.4
