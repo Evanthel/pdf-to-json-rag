@@ -14,6 +14,11 @@ updates:
       - dependency-name: chromadb
         update-types:
           - version-update:semver-major
+      # Newer ONNX minor versions caused SIGILL on the benchmark runner fleet.
+      - dependency-name: onnxruntime
+        update-types:
+          - version-update:semver-minor
+          - version-update:semver-major
       - dependency-name: mypy
         update-types:
           - version-update:semver-major
