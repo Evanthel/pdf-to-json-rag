@@ -7,7 +7,7 @@ name = "pdf-to-json-rag"
 version = "0.3.0"
 description = "Local-first, domain-agnostic PDF-to-JSON RAG pipeline with structured extraction and document-aware retrieval."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
 authors = [
@@ -17,7 +17,8 @@ dependencies = [
   "PyMuPDF",
   "pdf-inspector==0.2.7",
   "pytesseract",
-  "Pillow",
+  "Pillow>=13.0.0",
+  "certifi>=2026.10.18",
   "pydantic",
   "chromadb<1.0.0",
   # ONNX Runtime 1.21+ can SIGILL on part of the hosted x86 runner fleet.
@@ -50,6 +51,16 @@ quality = [
 [project.scripts]
 pdf-to-json-rag = "pdf_to_json_rag.cli:main"
 pdf-to-json-rag-web = "pdf_to_json_rag.web:main"
+
+# Security floors for transitive packages also apply when refreshing the lock.
+[tool.uv]
+constraint-dependencies = [
+  "aiohttp>=3.14.4",
+  "filelock>=4.2.1",
+  "oauthlib>=4.0.1",
+  "opentelemetry-api>=1.45.2",
+  "setuptools>=84.1.0",
+]
 
 [tool.setuptools]
 package-dir = {"" = "src"}
@@ -86,7 +97,7 @@ skip_covered = true
 output = "coverage.xml"
 
 [tool.mypy]
-python_version = "3.10"
+python_version = "3.11"
 mypy_path = "src"
 files = [
   "src/pdf_to_json_rag/answer_alignment.py",

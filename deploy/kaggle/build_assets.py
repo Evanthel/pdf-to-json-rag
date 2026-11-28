@@ -437,7 +437,7 @@ The result is intentionally pragmatic: **a more complex retrieval backend must e
             },
             "language_info": {
                 "name": "python",
-                "version": "3.10",
+                "version": "3.11",
             },
         },
         "nbformat": 4,
