@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Require Python 3.11 or later to install patched Pillow 13; Python 3.10 is no longer supported by Pillow.
+- Refresh Pillow, certifi, aiohttp, filelock, OAuthlib, OpenTelemetry, and setuptools security fixes in the lockfile.
+- Require patched Pillow and certifi in the public Hugging Face demo adapter.
+
 ## v0.3.0 — 2026-09-29
 
 `v0.3.0` focuses on measurable quality, reproducible builds, and security hardening while preserving the local-first Document AI workflow introduced in `v0.2.0`.

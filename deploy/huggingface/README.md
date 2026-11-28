@@ -4,7 +4,7 @@ emoji: 📄
 colorFrom: blue
 colorTo: indigo
 sdk: gradio
-sdk_version: 6.29.1
+sdk_version: 6.32.0
 python_version: 3.12
 app_file: app.py
 pinned: false
@@ -51,4 +51,4 @@ git clone https://huggingface.co/spaces/YOUR_USERNAME/pdf-to-json-rag-demo
 
 Commit and push `README.md`, `app.py`, `requirements.txt`, and `packages.txt`. The Space rebuilds automatically.
 
-ZeroGPU currently supports Python 3.10 and 3.12. Free personal accounts in good standing can host up to two ZeroGPU Spaces; otherwise select hardware allowed by the account's plan.
+This project requires Python 3.11 or later for patched Pillow support. The ZeroGPU adapter uses Python 3.12. Free personal accounts in good standing can host up to two ZeroGPU Spaces; otherwise select hardware allowed by the account's plan.
